@@ -1,0 +1,5 @@
+PTE01|Kompresor|Workshop Gedung A|2|30|5|1
+PTE02|Pneumatic Trainer|Lab Elektronika|4|60|20|1
+PTE03|Mesin Bubut CNC|Workshop Gedung D|1|20|1|1
+PTE04|Timbangan Analitik|Lab Kimia|3|45|10|1
+PTE05|Generator Cadangan|Lab Mesin|5|90|25|1
